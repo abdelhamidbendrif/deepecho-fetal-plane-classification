@@ -1,0 +1,16 @@
+name: deepecho
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - "torch>=2.9,<3"
+      - torchvision
+      - numpy
+      - pandas
+      - pillow
+      - scikit-learn
+      - onnx
+      - onnxruntime
+      - matplotlib

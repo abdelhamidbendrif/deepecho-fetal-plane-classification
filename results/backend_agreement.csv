@@ -1,0 +1,3 @@
+reference,backend,images,top1_agreement,mean_abs_logit_diff,max_abs_logit_diff
+PyTorch CPU FP32,ONNX Runtime CPU FP32,32,1.0,8.480196811433416e-06,7.086992263793945e-05
+PyTorch CPU FP32,TensorRT GPU,32,1.0,8.829559192236047e-06,3.7550926208496094e-05

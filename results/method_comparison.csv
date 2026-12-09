@@ -1,0 +1,3 @@
+Method,Learning rate,Trainable parameters,Best validation macro-F1
+Full fine-tuning,0.0001,11179590,0.947380189601556
+Feature extraction,0.001,3078,0.8402624494090675
